@@ -1,61 +1,94 @@
-<img src="icon.png" alt="" width="96">
+<p align="center">
+  <img src="banner.png" alt="Guckliste: everything you've watched, on one timeline." width="820">
+</p>
 
-# Guckliste für iPhone
+<p align="center">
+  <b>No ratings. No reviews. No sign-up. Just your history.</b>
+</p>
 
-Eine schlichte Timeline der Filme und Serien, die du gesehen hast. Ohne Bewertungen,
-ohne Anmeldung.
+<p align="center">
+  <a href="#install">Install</a> ·
+  <a href="#using-sidestore">SideStore</a> ·
+  <a href="#your-data">Your data</a> ·
+  <a href="https://github.com/Todt40/Guckliste-Releases/releases">All releases</a>
+</p>
 
-Hier liegen nur die fertigen iOS-Builds und die Source für **LiveContainer** und
-**SideStore**. Der Quellcode der App ist nicht öffentlich.
+---
 
-## Installieren
+Guckliste (German for "watch list") remembers the movies and shows you've seen. This is
+where you get it for iPhone.
 
-Voraussetzung: iOS 15 oder neuer und ein eingerichtetes
-[LiveContainer](https://github.com/LiveContainer/LiveContainer) (ab 3.7.0) oder
+- 🎬 **One timeline** for movies and series, grouped by date
+- 📺 **Episode by episode:** the shows you're watching stay pinned on top
+- 🕰️ **Watched it ages ago?** There's a section for things you can't date anymore
+- 🔁 **Rewatches** count too
+- 🫧 **Liquid Glass** design, light and dark
+
+The app itself is in German.
+
+## Install
+
+You need iOS 15 or later and either
+[LiveContainer](https://github.com/LiveContainer/LiveContainer) (3.7.0 or later) or
 [SideStore](https://sidestore.io).
 
-1. Diese Source hinzufügen:
+**1. Add this source:**
 
-   ```
-   https://raw.githubusercontent.com/Todt40/Guckliste-Releases/main/apps.json
-   ```
+```
+https://raw.githubusercontent.com/Todt40/Guckliste-Releases/main/apps.json
+```
 
-   Für LiveContainer kannst du stattdessen auch diesen Link in Safari öffnen:
+**2. Pick your app and install it:**
 
-   ```
-   livecontainer://sources?url=https://raw.githubusercontent.com/Todt40/Guckliste-Releases/main/apps.json
-   ```
-
-2. Die App in der Source auswählen und installieren.
-
-Alternativ lässt sich die `.ipa` von Hand unter
-[Releases](https://github.com/Todt40/Guckliste-Releases/releases) herunterladen. Sie ist
-unsigniert und läuft deshalb nur über LiveContainer, SideStore oder ähnliche Programme.
-
-## Welche App?
-
-| App | Wofür |
+| App | What it is |
 |---|---|
-| **Guckliste** | die normale App |
-| **Guckliste Dev** | Testversion mit eigenen Daten, kann Fehler enthalten |
+| **Guckliste** | The regular app. This is the one you want. |
+| **Guckliste Dev** | Test builds. Newer, but things may break. Keeps its own separate data. |
 
-Beide lassen sich nebeneinander installieren. Eine App taucht in der Source auf, sobald
-ihre erste Version veröffentlicht ist.
+An app shows up in the source once its first version is out.
 
-## Deine Daten
+<details>
+<summary>Other ways to install</summary>
 
-Deine Einträge liegen nur auf dem Gerät. Wird die App oder LiveContainer gelöscht, sind sie
-weg. Deshalb:
+<br>
 
-- In der App unter Einstellungen → „Automatische Sicherung“ einen Ordner wählen, z. B. in
+**LiveContainer shortcut:** open this link in Safari to add the source.
+
+```
+livecontainer://sources?url=https://raw.githubusercontent.com/Todt40/Guckliste-Releases/main/apps.json
+```
+
+**By hand:** download the `.ipa` from the
+[releases](https://github.com/Todt40/Guckliste-Releases/releases). It's unsigned, so it has
+to be installed through LiveContainer, SideStore or a similar tool.
+
+</details>
+
+## Using SideStore
+
+- **Refresh every 7 days.** With a free Apple account, apps signed by SideStore expire after a
+  week and won't open until you refresh them in SideStore. Your data stays, so don't delete
+  the app.
+- **App limit.** A free Apple account allows 3 sideloaded apps at a time, and SideStore is one
+  of them. Short on slots? Use LiveContainer, where apps inside it don't count.
+- **Updates.** New versions come through the source. Install them over the existing app
+  instead of deleting it first.
+- **Pick one place.** Guckliste in SideStore and Guckliste in LiveContainer don't share data.
+  To move, export a backup in one and import it in the other.
+
+## Your data
+
+Your history is stored on your iPhone only. **If you delete the app or LiveContainer, it's
+gone**, so set up a backup:
+
+- **Automatic:** Einstellungen → "Automatische Sicherung", then pick a folder, for example in
   iCloud Drive.
-- Vor einem Update zusätzlich „Sicherung exportieren“.
-- Zurückholen geht mit „Sicherung importieren“.
+- **Before an update:** Einstellungen → "Sicherung exportieren".
+- **To restore:** Einstellungen → "Sicherung importieren".
 
-Öffnet sich der Datei-Dialog nicht: in LiveContainer in den Einstellungen der App
-„Fix File Picker“ einschalten.
+File picker won't open? Turn on "Fix File Picker" in LiveContainer's settings for the app.
 
-## Über dieses Repo
+---
 
-`apps.json`, `icon.png` und die Releases werden automatisch erzeugt. Bitte nicht von Hand
-ändern, der nächste Build überschreibt es.
+<sub>This repo only holds the finished iOS builds; the source code is private. The builds,
+<code>apps.json</code> and <code>icon.png</code> are published automatically.</sub>
