@@ -1,0 +1,3 @@
+# IPAs belong in the GitHub releases, not in the repo.
+*.ipa
+.DS_Store
