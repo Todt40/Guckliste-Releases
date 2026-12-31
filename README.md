@@ -45,6 +45,9 @@ https://raw.githubusercontent.com/Todt40/Guckliste-Releases/main/apps.json
 | **Guckliste** | The regular app. This is the one you want. |
 | **Guckliste Dev** | Test builds. Newer, but things may break. Keeps its own separate data. |
 
+On the [releases page](https://github.com/Todt40/Guckliste-Releases/releases), test builds are
+marked **Pre-release**; the regular app's newest version is marked **Latest**.
+
 An app shows up in the source once its first version is out.
 
 <details>
