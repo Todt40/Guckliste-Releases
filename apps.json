@@ -4,6 +4,32 @@
   "iconURL": "https://raw.githubusercontent.com/Todt40/Guckliste-Releases/main/icon.png",
   "apps": [
     {
+      "name": "Guckliste",
+      "bundleIdentifier": "de.todt40.guckliste",
+      "developerName": "Todt40",
+      "localizedDescription": "Timeline der Filme und Serien, die du gesehen hast.",
+      "iconURL": "https://raw.githubusercontent.com/Todt40/Guckliste-Releases/main/icon.png",
+      "tintColor": "#5B6CFF",
+      "version": "0.5.0",
+      "versionDate": "2027-01-02T11:33:57Z",
+      "downloadURL": "https://github.com/Todt40/Guckliste-Releases/releases/download/prod-0.5.0/Guckliste-prod.ipa",
+      "size": 8889680,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.0",
+          "buildVersion": "6",
+          "date": "2027-01-02T11:33:57Z",
+          "downloadURL": "https://github.com/Todt40/Guckliste-Releases/releases/download/prod-0.5.0/Guckliste-prod.ipa",
+          "size": 8889680,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Guckliste Dev",
       "bundleIdentifier": "de.todt40.guckliste.dev",
       "developerName": "Todt40",
